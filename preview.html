@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b20">
+<title>Language | Download</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at 20% 20%, #482477 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, #25105a 0%, transparent 45%),
+        #100b20;
+    color: white;
+}
+
+.glow {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.glow.one {
+    background: #a855f7;
+    top: -80px;
+    left: -60px;
+}
+
+.glow.two {
+    background: #6366f1;
+    bottom: -100px;
+    right: -60px;
+}
+
+.container {
+    position: relative;
+    width: min(90%, 420px);
+    padding: 45px 25px 30px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    box-shadow: 0 20px 70px rgba(0,0,0,0.35);
+    animation: appear 0.8s ease;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 25px;
+    border-radius: 25px;
+    background: linear-gradient(135deg,#a855f7,#6366f1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    box-shadow: 0 10px 35px #8b5cf655;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #c4b5fd;
+    margin-bottom: 35px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    width: 100%;
+    padding: 17px 15px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.25s;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.download {
+    background: linear-gradient(110deg,#9333ea,#6d28d9);
+    box-shadow: 0 8px 25px #9333ea40;
+}
+
+.website {
+    background: rgba(255,255,255,0.08);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.15);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.credit {
+    margin-top: 23px;
+    font-size: 9px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 2px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width:480px) {
+    .container {
+        padding: 35px 22px 25px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .logo {
+        width: 78px;
+        height: 78px;
+        font-size: 36px;
+    }
+
+    .btn {
+        padding: 16px 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow one"></div>
+<div class="glow two"></div>
+
+<main class="container">
+
+    <div class="logo">🌐</div>
+
+    <h1>Language</h1>
+    <p class="subtitle">Choose your experience</p>
+
+    <div class="buttons">
+
+        <a class="btn download"
+           href="game.apk"
+           download="game.apk">
+            <span>⬇</span>
+            Download APK Game
+        </a>
+
+        <a class="btn website"
+           href="https://aghaffary.github.io/language/">
+            <span>↗</span>
+            Go to Site
+        </a>
+
+    </div>
+
+    <p class="credit">created by dn</p>
+
+</main>
+
+</body>
+</html>
